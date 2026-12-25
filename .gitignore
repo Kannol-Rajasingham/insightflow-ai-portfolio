@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/playwright-report/
+frontend/test-results/
+frontend/src.zip
+
+# IDE
+.vscode/
+.DS_Store
+
+# Local data
+/backend/uploads/*
+!/backend/uploads/*.py
+/backend/storage/
+/backend/forecast_results.csv
+/ml/data/raw_data/feature_engineered_data
+/ml/data/raw_data/final_dataset
+.ipynb_checkpoints/
+*.log
+
+/Instructions.md
